@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-route-bench"
+version = "0.1.0"
+description = "Zero-dependency confidence-gated model router and execution-verified benchmark harness for xAI's Grok API"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+grok-rb = "grok_route_bench.cli:main"
+grok-rb-mcp = "grok_route_bench.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["grok_route_bench*"]

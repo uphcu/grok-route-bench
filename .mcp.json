@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grok-route-bench": {
+      "command": "python3",
+      "args": ["-m", "grok_route_bench.mcp_server"]
+    }
+  }
+}
